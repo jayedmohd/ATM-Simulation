@@ -42,7 +42,7 @@ The application is built using **Java Swing** for a graphical user interface and
 
 ### ⭐ Steps to Run the Project
 
-1.  git clone https://github.com/HimanshuHeda/Bank_Management_System_Java.git
+1.  git clone https://github.com/jayedmohd/ATM-Simulation.git
     
 2.  **Open the project** in your Java IDE.
     
@@ -117,30 +117,3 @@ Screenshots
 *   🔒 **OTP Verification**: Add an extra layer of security during login and transactions.
     
 *   🎨 **Enhanced GUI**: Upgrade the user interface for a more **modern and intuitive** experience.
-    
-
-🤝 Contributing
----------------
-
-Contributions are welcome! If you want to contribute:
-
-1.  **Fork** the repository.
-2.  **Create** a new feature branch.
-3.  **Commit** your changes with meaningful messages.
-4.  **Submit** a pull request.
-    
-
-📜 License
-----------
-
-This project is licensed under the **MIT License**. See the [LICENSE](https://github.com/HimanshuHeda/Bank_Management_System_Java?tab=MIT-1-ov-file) file for details.
-
-📞 Contact
-----------
-
-For any queries or suggestions, feel free to reach out:
-
-*   **👤 Name:** Himanshu Heda
-*   📧 **Email:** himanshuheda123@gmail.com
-*   💻 **GitHub:** [HimanshuHeda](https://github.com/HimanshuHeda)
-*   🔗 **LinkedIn:** [Himanshu Heda](https://www.linkedin.com/in/himanshu-heda/)
